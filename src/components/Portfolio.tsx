@@ -17,7 +17,7 @@ const portfolioImages = [
 ];
 
 const Portfolio = () => (
-  <section id="portfolio" className="py-20 bg-blue-50">
+  <section id="portfolio" className="py-20 bg-white">
     <div className="container mx-auto px-6">
       <SectionHeading id="portfolio">施工事例</SectionHeading>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6">

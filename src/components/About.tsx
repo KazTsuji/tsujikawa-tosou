@@ -35,7 +35,7 @@ const About = () => (
       </div>
     </div>
     {/* 挿入した画像 */}
-    <div className="mt-12">
+    <div className="mt-10 pt-4 bg-white">
       <Image
         src="/a1.png"
         alt="大阪府泉大津市で塗装工事を行う職人" // alt属性をより具体的に

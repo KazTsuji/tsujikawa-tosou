@@ -26,7 +26,7 @@ const services = [
 ];
 
 const Services = () => (
-  <section id="services" className="py-20 bg-white">
+  <section id="services" className="py-6 bg-white">
     <div className="container mx-auto px-6">
       <SectionHeading id="services">サービス内容</SectionHeading>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

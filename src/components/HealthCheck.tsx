@@ -9,7 +9,7 @@ const SectionHeading = ({ children, id }: { children: React.ReactNode, id: strin
 );
 
 const HealthCheck = () => (
-  <section id="health-check" className="py-20 bg-white">
+  <section id="health-check" className="py-12 bg-white">
     <div className="container mx-auto px-6 max-w-6xl">
       <SectionHeading id="health-check">おうち健康チェック</SectionHeading>
       <p className="text-center text-gray-600 leading-relaxed md:text-3xl mb-12">

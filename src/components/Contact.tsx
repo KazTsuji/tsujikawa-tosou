@@ -128,7 +128,7 @@ const Contact = () => {
               </div>
               <div>
                 <p className="text-lg font-semibold text-gray-800">電話番号</p>
-                <a href="tel:08038636779" className="text-gray-600 hover:underline">080-3863-6779</a>
+                <a href="tel:0120959224" className="text-gray-600 hover:underline">0120959224</a>
                 <p className="text-gray-500 text-sm">平日: 8:00-18:00 / 土曜: 8:00-17:00</p>
               </div>
             </div>

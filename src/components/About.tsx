@@ -16,11 +16,11 @@ const About = () => (
         <div className="md:justify-center">
           <div className="flex justify-center md:justify-start">
             <Image
-              src="/comLogo2.jpg"
+              src="/comLogo4.png"
               alt="辻川塗装の会社ロゴ" // alt属性をより具体的に
               width={200}
               height={260}
-              className="shadow-lg object-cover"
+              className="object-cover"
             />
           </div>
         </div>
@@ -37,7 +37,7 @@ const About = () => (
     {/* 挿入した画像 */}
     <div className="mt-10 pt-4 bg-white">
       <Image
-        src="/a1.png"
+        src="/a2.png"
         alt="大阪府泉大津市で塗装工事を行う職人" // alt属性をより具体的に
         width={1200}
         height={600}

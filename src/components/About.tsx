@@ -8,7 +8,7 @@ const SectionHeading = ({ children, id }: { children: React.ReactNode, id: strin
 );
 
 const About = () => (
-  <section id="about" className=" bg-blue-50">
+  <section id="about" className="bg-blue-50">
     <div className="container mx-auto max-w-6xl pt-10">
       <SectionHeading id="about">会社概要</SectionHeading>
       <div className="grid grid-cols-1 md:grid-cols-4 items-center">
@@ -17,7 +17,7 @@ const About = () => (
           <div className="flex justify-center md:justify-start">
             <Image
               src="/comLogo4.png"
-              alt="辻川塗装の会社ロゴ" // alt属性をより具体的に
+              alt="辻川塗装の会社ロゴ"
               width={200}
               height={260}
               className="object-cover"
@@ -34,16 +34,18 @@ const About = () => (
         </div>
       </div>
     </div>
-    {/* 挿入した画像 */}
-    <div className="mt-10 pt-4 bg-white">
-      <Image
-        src="/a2.png"
-        alt="大阪府泉大津市で塗装工事を行う職人" // alt属性をより具体的に
-        width={1200}
-        height={600}
-        layout="responsive"
-        objectFit="cover"
-      />
+
+    {/* 挿入した画像（サイズ調整） */}
+    <div className="mt-10 py-8 px-4 bg-white">
+      <div className="max-w-6xl mx-auto">
+        <Image
+          src="/a2.png"
+          alt="大阪府泉大津市で塗装工事を行う職人"
+          width={1000}
+          height={600}
+          className="w-full h-auto max-h-[600px] object-cover"
+        />
+      </div>
     </div>
   </section>
 );
